@@ -1,0 +1,83 @@
+creating empty folder
+venv
+excel-upload v1.0
+
+excel-upload v0.5
+
+creaing the env
+    `python -m venv venv`
+
+activate the env
+    `source bin/activate`
+
+install fastapi
+    `pip3 install fastapi uvicorn`
+
+to run the app
+    `uvicorn main:app --reload`
+
+localhost:8080
+
+# restapi
+to get to store the data in server
+
+HTTP methods:
+get
+    to get the data from the db
+post
+    to store the dat in the db
+    fileupload or sending huge amount of data.
+
+put
+    update a row record in db
+patch
+    to updae only one record in db
+delete
+    to delete the record in db
+
+
+www.google.com/login?name=asdfasdf
+
+www.google.com->domainname
+login-> endpoint
+after the qustion-> query param
+
+www.chatgpt.com/search?q=what is python
+
+www.chatgpt.com-> domain name
+/search-> endpoint
+?q = query param
+
+to run the server in local
+localhost:8080/login?q=sdfasdf
+
+
+http://127.0.0.1:8000/login
+
+to send the data:
+queryparam
+    will be exist in the url and starts with ?
+    wil be apply for all http method.
+    only limited text can be send.huge text cannot be passed
+    browser history willl be maintained
+    for sending the secure data we shuld not use
+
+requestbody
+    for snding alphanumeric data.separated from in the url
+    wil be apply for all http method excep get
+    huge text can be passed..ex:image file ,video,audios
+    browser history will not be maintained for the data
+    for sending the secure data we shuld  use only post
+
+pathvariable
+    for snding alphanumeric data.but will be in the url and starts wth /
+     wil be apply for all http method
+    huge text cannot be passed
+    browser history will be maintained
+    for sending the secure data we shuld not use only post
+
+
+pip install fastapi uvicorn
+pip install python-dotenv
+pip install sqlalchemy pymysql
+pip install python-multipart
